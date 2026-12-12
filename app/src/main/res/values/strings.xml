@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PrivateGate</string>
+    <string name="locked">PrivateGate is locked</string>
+    <string name="unlock">Unlock with strong biometric</string>
+    <string name="save_private_setting">Save private setting</string>
+    <string name="clear_private_setting">Clear private data</string>
+    <string name="private_setting_hint">Private setting</string>
+    <string name="saved">Saved in encrypted local storage</string>
+    <string name="cleared">Private data cleared</string>
+    <string name="screen_protected">Screen capture and mirroring blocked</string>
+    <string name="unavailable">Strong biometric authentication is unavailable</string>
+    <string name="failed">Authentication failed</string>
+</resources>
